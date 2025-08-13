@@ -13,6 +13,15 @@ public class TestInterfata {
         //culoarea interfetei  - galbena 
         frame.getContentPane().setBackground(new java.awt.Color(255, 255, 0));
 
+        //textarea pentru afisarea rezultatelor
+        JTextArea textArea = new JTextArea();
+        textArea.setBounds(20, 320, 300, 200);
+        textArea.setEditable(false);
+        textArea.setBackground(new java.awt.Color(255, 255, 255));
+        textArea.setForeground(new java.awt.Color(0, 0, 255));
+        textArea.setFont(new java.awt.Font("Tahoma", 1, 12));
+        frame.add(textArea);
+
    
 		JLabel nr = new JLabel("Cafea macinata:"); // eticheta
 		nr.setBounds(20, 20, 150, 20); // pozitia etichetei
@@ -81,7 +90,7 @@ public class TestInterfata {
         frame.add(afiseazaButton);
 
 
-        frame.setSize(400, 400); // dimensiunea ferestrei
+        frame.setSize(400, 600); // dimensiunea ferestrei
         frame.setTitle("Cafea Macinata");
         frame.setLayout(null);   
         frame.setVisible(true);

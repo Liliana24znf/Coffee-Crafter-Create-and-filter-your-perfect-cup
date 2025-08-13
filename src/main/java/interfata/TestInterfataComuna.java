@@ -52,6 +52,14 @@ public class TestInterfataComuna {
                 textArea.setText(" " + listaCafeaMacinata);
             } 
         });
+        //adaugarea langa butonul cafea macinata, a unei poze cu cafea macinata
+        ImageIcon image = new ImageIcon("C:\\Users\\LILIANA-PC\\cafea\\cafeamacinata.jpg");
+        JLabel imageLabel = new JLabel(image);
+        //redimensionarea imaginii 
+        Image img = image.getImage();
+     
+        frame.add(imageLabel);
+        
        
         JLabel tipulDeMacinare = new JLabel("Tipul de macinare:"); // eticheta
         tipulDeMacinare.setBounds(100, 100, 130, 20); // pozitia etichetei
@@ -323,7 +331,8 @@ public class TestInterfataComuna {
         frame.add(textArea);    
         frame.add(btnClear);
         frame.add(saveButton);
-        frame.setSize(1000, 1000);
+        //size of the frame cat tot ecranul
+        frame.setSize(1900, 1040);
         frame.setTitle("Interfata Grafica");
         frame.setLayout(null);
         frame.setVisible(true);

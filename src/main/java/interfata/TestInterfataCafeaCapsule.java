@@ -1,4 +1,5 @@
 package Interfata;
+import java.awt.event.ActionListener;
 import java.util.ArrayList;
 import javax.swing.*;
 
@@ -81,9 +82,14 @@ public class TestInterfataCafeaCapsule {
         JTextArea textArea = new JTextArea();
         textArea.setBounds(300, 20, 400, 300);
         frame.add(textArea);
+        textArea.setEditable(false);
+        textArea.setLineWrap(true);
+        textArea.setWrapStyleWord(true);
+        JScrollPane scroll = new JScrollPane(textArea);
+        scroll.setVerticalScrollBarPolicy(ScrollPaneConstants.VERTICAL_SCROLLBAR_ALWAYS);
+        scroll.setBounds(300, 20, 400, 300);
+        frame.add(scroll);
         
-      
-
 
     }
         
